@@ -1,0 +1,25 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="gXPjOkHzDckhoHsDrXUn">
+    <mxGraphModel dx="1498" dy="1271" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Mw_Za3tiTF_P0GgbjiSo-2" parent="1" style="swimlane;whiteSpace=wrap;html=1;rotation=90;" value="" vertex="1">
+          <mxGeometry height="170.47" width="255.93" x="350" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="JPITXwSvN-HE321DWbgU-7" parent="Mw_Za3tiTF_P0GgbjiSo-2" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=14;rotation=91;" value="&lt;p style=&quot;margin: 0px 0px 10.7px; font-style: normal; font-variant-caps: normal; font-width: normal; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;font-kerning: none;&quot;&gt;Tableflow: Restaurant Management System with Data Analytics for UNLTD 199&lt;/span&gt;&lt;/p&gt;&lt;br&gt;&lt;p style=&quot;margin: 0px 0px 10.7px; font-style: normal; font-variant-caps: normal; font-width: normal; line-height: normal; font-family: Arial; font-size-adjust: none; font-kerning: auto; font-variant-alternates: normal; font-variant-ligatures: normal; font-variant-numeric: normal; font-variant-east-asian: normal; font-variant-position: normal; font-feature-settings: normal; font-optical-sizing: auto; font-variation-settings: normal; -webkit-text-stroke-width: 0px; -webkit-text-stroke-color: rgb(0, 0, 0);&quot;&gt;&lt;span style=&quot;font-kerning: none;&quot;&gt;&amp;nbsp;&lt;/span&gt;&lt;/p&gt;&lt;div&gt;&lt;span style=&quot;font-kerning: none;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="110" x="40" y="70.23000000000002" as="geometry" />
+        </mxCell>
+        <mxCell id="JPITXwSvN-HE321DWbgU-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Admin&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="217.5" x="566.25" y="108.75" as="geometry" />
+        </mxCell>
+        <mxCell id="JPITXwSvN-HE321DWbgU-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Staff&lt;/font&gt;" vertex="1">
+          <mxGeometry height="125" width="217.5" x="580" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="JPITXwSvN-HE321DWbgU-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;rotation=90;" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;Customer&lt;/font&gt;" vertex="1">
+          <mxGeometry height="133.3" width="245.38" x="50" y="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
